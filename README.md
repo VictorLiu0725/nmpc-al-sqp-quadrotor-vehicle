@@ -1,9 +1,9 @@
 # Zero-Solver AL-SQP Nonlinear MPC (NMPC) — Quadrotor & Autonomous Vehicle Benchmark
 
-[![Full 3-Lang Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%203--Lang%20Source%20%2439%20Early--Bird-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/nmpc-al-sqp-3lang)
+[![Full 3-Lang Source on Gumroad](https://img.shields.io/badge/Gumroad-Full%203--Lang%20Source%20%2439%20Launch-FF90E8?style=for-the-badge&logo=gumroad&logoColor=black)](https://gumroadalbert.gumroad.com/l/nmpc-al-sqp-3lang)
 [![Free ROS 2 Debug Skill](https://img.shields.io/badge/Free%20%240%2B-ROS%202%20Autonomy%20Debug%20Skill-22C55E?style=for-the-badge)](https://gumroadalbert.gumroad.com/l/autonomy-debug)
 
-> **Showcase & Whitepaper Repository:** This public repository hosts the live demonstration media, verified 3-language benchmark results, and full LaTeX mathematical derivation whitepaper. Full **C++17 (Eigen3 only) + Pure-NumPy Python + 0-Toolbox Base MATLAB** source code is available on [Gumroad ($39 Early-Bird, regularly $59)](https://gumroadalbert.gumroad.com/l/nmpc-al-sqp-3lang).
+> **Showcase & Whitepaper Repository:** This public repository hosts the live demonstration media, verified 3-language benchmark results, and full LaTeX mathematical derivation whitepaper. Full **C++17 (Eigen3 only) + Pure-NumPy Python + 0-Toolbox Base MATLAB** source code is available on [Gumroad (Launch price: $39)](https://gumroadalbert.gumroad.com/l/nmpc-al-sqp-3lang).
 
 ![AL-SQP NMPC Live Demo](docs/media/nmpc_demo.gif)
 
@@ -38,7 +38,7 @@ This benchmark evaluates a clean, zero-external-solver **Single-Shooting Analyti
 
 ## Get the Complete 3-Language Source Package
 
-👉 **[Download Full C++17 + Pure NumPy + 0-Toolbox MATLAB Source ZIP ($39 Early-Bird)](https://gumroadalbert.gumroad.com/l/nmpc-al-sqp-3lang)**
+👉 **[Download Full C++17 + Pure NumPy + 0-Toolbox MATLAB Source ZIP (Launch price: $39)](https://gumroadalbert.gumroad.com/l/nmpc-al-sqp-3lang)**
 
 Includes:
 - Pure C++17 Eigen3-only AL-SQP + Adaptive-Restart FISTA Box-QP solver (`common/EigenFistaBoxQP.hpp` + 3 CMake projects)
